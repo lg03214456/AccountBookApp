@@ -16,7 +16,7 @@
     "pinia": "^3.0.4",
     "primeicons": "^7.0.0",
     "primevue": "^4.5.4",
-    "vue": "^3.5.24",
+    "vue": "^3.5.47",
     "vue-advanced-cropper": "^2.8.9",
     "vue-router": "^4.6.4"
   },
